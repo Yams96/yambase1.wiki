@@ -7,3 +7,8 @@
 * I like git hub wiki
   * Notes in the wiki is key to build up the wiki as we go
   * Having the wiki close to the code is also really important too
+# Requirements
+* project runs embedded linux
+* project runs ros 
+* project has a user interface, could be a controller 
+* project controls yambot
